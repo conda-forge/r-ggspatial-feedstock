@@ -3,7 +3,7 @@
 
 package:
   name: r-ggspatial
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 62c01580ebde71ac54a3f7acce4ccdaaaf1f088dfe3c0ce8b509df6a8cf64182
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
